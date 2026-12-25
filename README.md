@@ -24,9 +24,9 @@
 
 🎓 **B.Tech CSE** · CGPA 9.55 (current)<br/>
 🏫 Institute of Engineering and Management, Kolkata<br/>
-🔭 **Building:** J.A.R.V.I.S, a personalized AI assistant<br/>
+🔭 **Building:** Visualtron, a personalized AI assistant<br/>
 🔬 **Researching:** Computational Fluid Dynamics (backward-facing-step channel)<br/>
-🌱 **Learning:** Data Structures & Algorithms · Machine Learning · Web Development<br/>
+🌱 **Learning:** Data Structures & Algorithms · Machine Learning · Web Development · Database Management System<br/>
 🤖 **Focus:** AI / ML · Full-Stack Development · Data Analytics<br/>
 📍 Madhyamgram, Kolkata, India<br/>
 🗣️ English · Hindi · Bengali<br/>
@@ -96,6 +96,14 @@
 <td><img src="https://skillicons.dev/icons?i=css&theme=dark" width="48"/></td>
 <td><img src="https://skillicons.dev/icons?i=js&theme=dark" width="48"/></td>
 <td><img src="https://skillicons.dev/icons?i=flask&theme=dark" width="48"/></td>
+<td><img src="https://skillicons.dev/icons?i=tensorflow&theme=dark" width="48"/></td>
+<td><img src="https://skillicons.dev/icons?i=pytorch&theme=dark" width="48"/></td>
+<td><img src="https://skillicons.dev/icons?i=sklearn&theme=dark" width="48"/></td>
+<td><img src="https://skillicons.dev/icons?i=opencv&theme=dark" width="48"/></td>
+<td><img src="https://skillicons.dev/icons?i=numpy&theme=dark" width="48"/></td>
+<td><img src="https://skillicons.dev/icons?i=pandas&theme=dark" width="48"/></td>
+<td><img src="https://skillicons.dev/icons?i=jupyter&theme=dark" width="48"/></td>
+<td><img src="https://skillicons.dev/icons?i=anaconda&theme=dark" width="48"/></td>
 </tr>
 <tr>
 <td><img src="https://skillicons.dev/icons?i=git&theme=dark" width="48"/></td>
