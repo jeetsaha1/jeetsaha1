@@ -2,9 +2,12 @@
 
 <img src="./assets/hero.svg" width="100%" alt="Jeet Saha — Computer Science & Engineering, AI/ML, Full-Stack, CFD"/>
 
+<h2>👋 Hi, I'm <span>Jeet Saha</span>!</h2>
+
 <a href="https://portfolio-nine-amber-y3a4zznim0.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0B1117?style=for-the-badge&logo=vercel&logoColor=00E676"/></a>
 <a href="https://www.linkedin.com/in/jeetsaha1/"><img src="https://img.shields.io/badge/LinkedIn-0B1117?style=for-the-badge&logo=linkedin&logoColor=00A8FF"/></a>
 <a href="mailto:jeet2022saha@gmail.com"><img src="https://img.shields.io/badge/Email-0B1117?style=for-the-badge&logo=gmail&logoColor=00D9FF"/></a>
+<a href="https://www.instagram.com/jeetsaha800/"><img src="https://img.shields.io/badge/Instagram-0B1117?style=for-the-badge&logo=instagram&logoColor=00C853"/></a>
 <a href="https://github.com/jeetsaha1"><img src="https://img.shields.io/badge/GitHub-0B1117?style=for-the-badge&logo=github&logoColor=F8FAFC"/></a>
 
 <img src="https://komarev.com/ghpvc/?username=jeetsaha1&color=00e676&style=for-the-badge&label=PROFILE+VIEWS&labelColor=0B1117" alt="profile views"/>
@@ -13,22 +16,24 @@
 
 <br/>
 
-## 🧠 About
+## 🧠 About me
 
-I'm a Computer Science & Engineering undergraduate at the **Institute of Engineering and Management, Kolkata**, working at the intersection of AI/ML, full-stack development, and computational research. I like turning ambiguous problems into working systems — a chatbot-driven payroll platform, a personal AI assistant, or a numerical solver for fluid flow — with equal weight on precision and purpose.
+<div align="center">
 
-<table width="100%">
-<tr>
-<td width="33%" align="center">🎓<br/><b>Education</b><br/><sub>B.Tech, CSE</sub></td>
-<td width="33%" align="center">🏫<br/><b>Institute</b><br/><sub>IEM, Kolkata</sub></td>
-<td width="33%" align="center">📊<br/><b>CGPA</b><br/><sub>9.55 (current)</sub></td>
-</tr>
-<tr>
-<td width="33%" align="center">📍<br/><b>Location</b><br/><sub>Kolkata, India</sub></td>
-<td width="33%" align="center">🔬<br/><b>Research</b><br/><sub>Computational Fluid Dynamics</sub></td>
-<td width="33%" align="center">🤖<br/><b>Focus</b><br/><sub>AI / ML + Software Dev</sub></td>
-</tr>
+<table>
+<tr><td>🎓 <b>Education</b></td><td>B.Tech, Computer Science & Engineering · CGPA 9.55 (current)</td></tr>
+<tr><td>🏫 <b>Institute</b></td><td>Institute of Engineering and Management, Kolkata</td></tr>
+<tr><td>🔭 <b>Currently building</b></td><td>J.A.R.V.I.S, a personalized AI assistant</td></tr>
+<tr><td>🔬 <b>Research</b></td><td>Computational Fluid Dynamics (backward-facing-step channel)</td></tr>
+<tr><td>🤖 <b>Focus</b></td><td>AI / ML · Full-Stack Development · Data Analytics</td></tr>
+<tr><td>📍 <b>Location</b></td><td>Madhyamgram, Kolkata, India</td></tr>
+<tr><td>🗣️ <b>Languages</b></td><td>English · Hindi · Bengali</td></tr>
+<tr><td>⚡ <b>Motto</b></td><td>Code • Learn • Research • Build • Repeat</td></tr>
 </table>
+
+</div>
+
+I turn ambiguous problems into working systems, from a chatbot-driven payroll platform to a numerical solver for fluid flow, with equal weight on precision and purpose.
 
 ## ⚡ Currently
 
@@ -41,11 +46,7 @@ I'm a Computer Science & Engineering undergraduate at the **Institute of Enginee
 
 <div align="center">
 
-`Languages` &nbsp;<img src="https://skillicons.dev/icons?i=python,c,cpp,java&theme=dark"/>
-<br/><br/>
-`Web` &nbsp;<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark"/>
-<br/><br/>
-`Tools` &nbsp;<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,xampp,jupyter&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=python,c,cpp,java,html,css,js,git,github,vscode,idea,xampp,jupyter&theme=dark&perline=7"/>
 <br/><br/>
 
 <img src="https://img.shields.io/badge/Data%20Structures-0B1117?style=flat-square&logoColor=00E676&labelColor=0B1117&color=0F2A43"/>
@@ -160,5 +161,7 @@ I'm a Computer Science & Engineering undergraduate at the **Institute of Enginee
 </div>
 
 <br/>
+
+<div align="center"><sub>Made with ♥ by <b>Jeet Saha</b></sub></div>
 
 <img src="./assets/footer.svg" width="100%" alt="footer"/>
