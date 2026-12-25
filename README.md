@@ -95,6 +95,7 @@
 <td><img src="https://skillicons.dev/icons?i=html&theme=dark" width="48"/></td>
 <td><img src="https://skillicons.dev/icons?i=css&theme=dark" width="48"/></td>
 <td><img src="https://skillicons.dev/icons?i=js&theme=dark" width="48"/></td>
+<td><img src="https://skillicons.dev/icons?i=flask&theme=dark" width="48"/></td>
 </tr>
 <tr>
 <td><img src="https://skillicons.dev/icons?i=git&theme=dark" width="48"/></td>
@@ -103,7 +104,8 @@
 <td><img src="https://skillicons.dev/icons?i=idea&theme=dark" width="48"/></td>
 <td><img src="https://skillicons.dev/icons?i=xampp&theme=dark" width="48"/></td>
 <td><img src="https://skillicons.dev/icons?i=jupyter&theme=dark" width="48"/></td>
-<td></td>
+<td><img src="https://skillicons.dev/icons?i=sqlite&theme=dark" width="48"/></td>
+<td><img src="https://skillicons.dev/icons?i=spring&theme=dark" width="48"/></td>
 </tr>
 </table>
 
