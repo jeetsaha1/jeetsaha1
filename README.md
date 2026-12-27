@@ -146,7 +146,7 @@
 
 <h3>🔬 Research Lab</h3>
 
-<img src="./assets/research.svg" width="100%" alt="CFD research — backward-facing-step channel"/>
+<!-- <img src="./assets/research.svg" width="100%" alt="CFD research — backward-facing-step channel"/> -->
 
 </div>
 
