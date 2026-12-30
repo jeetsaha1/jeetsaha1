@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero.svg" width="100%" alt="Jeet Saha — Computer Science & Engineering, AI/ML, Full-Stack, CFD"/>
+<img src="https://raw.githubusercontent.com/jeetsaha1/jeetsaha1/main/assets/hero.svg?v=bd1a86001b83173fc6c1753a3fcfccc1370e3a42" width="100%" alt="Jeet Saha — Computer Science & Engineering, AI/ML, Full-Stack, CFD"/>
 
 <h2>👋 Hi, I'm <a href="https://portfolio-nine-amber-y3a4zznim0.vercel.app/">Jeet Saha</a>!</h2>
 
